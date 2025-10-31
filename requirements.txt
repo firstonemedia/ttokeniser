@@ -1,0 +1,4 @@
+# requirements.txt
+pandas==2.2.3
+cryptography==43.0.3
+pyarrow
