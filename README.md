@@ -58,7 +58,7 @@ Tokeniser/
 ### 1️⃣ Clone or download
 
 ```bash
-git clone https://github.com/firstonemedia/ttokeniser/ttokenizer.git
+git clone https://github.com/firstonemedia/ttokeniser.git
 cd tokenizer
 ```
 
